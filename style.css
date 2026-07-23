@@ -1,0 +1,25 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root{
+    /* Colors */
+    --clr-grey: #2A4144;
+    --clr-light-grey: #86A2A5;
+    --clr-white: #FFF;
+    --clr-green: #0C7D69;
+    --clr-green-light: #E0F1E8;
+    --clr-error: #D73C3C;
+
+    /* Typogr aphy */
+    --ff-main: "Karla", sans-serif;
+
+
+    /* spacing */
+    --gap-1600: 128px;
+    --gap-500: 40px;
+    --gap-400: 32px;
+    --gap-300: 24px;
+    --gap-200: 16px;
+    --gap-150: 12px;
+    --gap-100: 8px;
+}
