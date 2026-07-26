@@ -1,0 +1,195 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root{
+    /* Colors */
+    --clr-grey: #2A4144;
+    --clr-light-grey: #86A2A5;
+    --clr-white: #FFF;
+    --clr-green: #0C7D69;
+    --clr-green-light: #E0F1E8;
+    --clr-error: #D73C3C;
+
+    /* Typogr aphy */
+    --ff-main: "Karla", sans-serif;
+
+
+    /* spacing */
+    --gap-1600: 128px;
+    --gap-500: 40px;
+    --gap-400: 32px;
+    --gap-300: 24px;
+    --gap-200: 16px;
+    --gap-150: 12px;
+    --gap-100: 8px;
+}
+
+
+/* reset */
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+h1,
+fieldset {
+  margin: 0;
+}
+
+fieldset {
+  padding: 0;
+  border: 0;
+}
+
+
+/* base styles */
+body{
+    display: grid;
+    height: 100%;
+    width: 100%;
+    place-items: center;
+    background-color: var(--clr-green-light);
+    font-family: var(--ff-main);
+}
+
+
+
+form{
+
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    max-width: 795px;
+    padding: var(--gap-500);
+    align-items: flex-start;
+    border-radius: 8px;
+
+}
+
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-100);
+}
+
+input{
+    font-size: 1.125rem;
+    border-radius: 8px;
+    border: 1px solid var(--clr-light-grey);
+    font-weight: 400;
+    line-height: 150%;
+
+}
+
+.names-container{
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-200);
+}
+
+.input-container label, .input-container legend, label{
+    font-size: 1rem;
+    color: var(--clr-grey);
+    font-weight: 400;
+    line-height: 150%;
+    border: none;
+}
+
+fieldset{
+
+    border: none;
+}
+
+.email-container{
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    gap: var(--gap-100);
+
+}
+
+.email-container input{
+    width: 100%;
+    align-self: stretch;
+}
+.email{
+    align-self: stretch;
+}
+
+.query, .support{
+    border: 1px solid var(--clr-light-grey);
+    padding: 4px;
+    display: flex;
+    flex: 1 0 0;
+    align-items: center;
+    border-radius: 8px;
+    gap: var(--gap-300);
+}
+
+.query-container{
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-200);
+    align-self: stretch;
+}
+
+.message{
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    gap: var(--gap-150);
+
+}
+
+textarea{
+    font-size: 1.25rem;
+    padding: var(--gap-150) var(--gap-300);
+    border-radius: 8px;
+    border: 1px solid var(--clr-light-grey);
+    resize: none;
+}
+
+button{
+    align-self: stretch;
+    padding: var(--gap-200) var(--gap-500);
+    background-color: var(--clr-green);
+    border: none;
+    border-radius: 8px;
+    font-size: .8rem;
+    color: white;
+    font-weight: 700;
+    line-height: 150%;
+    font-family: var(--ff-main);
+
+}
+
+
+
+/* States */
+
+.query:has(input:checked),
+.support:has(input:checked) {
+  background-color: var(--clr-green-light);
+  border-color: var(--clr-green);
+}
+
+p{
+    color: var(--clr-error);
+    font-size: .85rem;
+}
+
+.hidden{
+    display: none;
+}
+
+.input-error{
+    border: 1px solid var(--clr-error);
+}

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
   
   <title>Frontend Mentor | Contact form</title>
 
@@ -21,81 +22,65 @@
       <form action="">
           
           <h1 class="contact-us">Contact Us</h1>
-          <div class="first-name-container">
+            <fieldset class="names-container">
+              <div class="first-name-container input-container">
             <label for="firstName">First Name *</label>
             <input type="text" name="firstName" id="firstName"  required >
-          
+                  <p class="hidden" id="firstName-Error">This field is required</p>
           </div>
-          <div class="last-name-container">
+          <div class="last-name-container input-container">
             <label for="lastName">Last Name *</label> 
             <input type="text" name="lastName" id="lastName"  required >
-          
+             <p class="hidden" id="lastName-Error">This field is required</p>
           </div>
-            <div class="email-container">
+
+            </fieldset>
+            <fieldset class="email">
+            <div class="email-container input-container">
               <label for="email">Email Address *</label>
               <input type="email" name="email" id="email" required >
+               <p class="hidden" id="email-Error">This field is required</p>
             </div>
-              
-              <fieldset>
-                <legend>Query Type *</legend>
+            </fieldset>
+              <fieldset class="input-container query-container">
+                <legend>Inquiry Type *</legend>
             <div class="query">
-              <label for="query" class="general-query">
-                <input type="radio" name="query-type" id="query" required  value="General Query">
-                General Query</label>
+              <label for="query" class="general-Inquiry">
+                <input type="radio" name="Inquiry-type" id="general-Inquiry" required  value="General Inquiry">
+                General Inquiry</label>
             </div>
               <div class="support">
-                <label for="support" class="support">
+                <label for="support">
                   <input type="radio" name="query-type" id="support" required  value="Support Request">
+              
                   Support Request</label>
+                   
               </div>
+              
               </fieldset>
-             
+              <p class="hidden " id="query-error">Please select a query type</p>
+             <fieldset class="message">
               <div class="message">
                 <label for="message">Message * </label>
                 <textarea name="message" id="message" maxlength="300" required ></textarea>
+                 <p class="hidden" id="message-Error">This field is required</p>
               </div>
               
               <div class="consent">
                 <input type="checkbox" name="consent" id="consent" required >
                 <label for="consent">I consent to being contacted by the team *</label>
+                 <p class="hidden" id="consent-Error">To submit this form, please consent to being contacted</p>
               </div>
-              
+              </fieldset>
               <button type="submit">Submit</button>
-          
+              
       </form>
 
 
 
 
 
-  Contact Us
-
-  First Name
-  This field is required
-
-  Last Name
-  This field is required
-
-  Email Address
-  Please enter a valid email address
-  This field is required
-
-  Query Type
-  General Enquiry
-  Support Request
-  Please select a query type
-
-  Message
-  This field is required
-
-  I consent to being contacted by the team
-  To submit this form, please consent to being contacted
-
-  Submit
-
-  Message Sent!
-  Thanks for completing the form. We'll be in touch soon!
-  
+        <script src="script.js"></script>
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
