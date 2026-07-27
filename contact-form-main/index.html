@@ -17,65 +17,80 @@
 </head>
 <body>
 
-
-
+  <main>
+      <h1 class="form-title">
+        Contact Us
+      </h1>
       <form action="">
+        <div class="name-group">
           
-          <h1 class="contact-us">Contact Us</h1>
-            <fieldset class="names-container">
-              <div class="first-name-container input-container">
-            <label for="firstName">First Name *</label>
-            <input type="text" name="firstName" id="firstName"  required >
-                  <p class="hidden" id="firstName-Error">This field is required</p>
+          <div class="input-container">
+            <label for="fname">
+              First Name
+            </label>
+            <input type="text" name="fname" id="fname" required>
+            <p class="hidden error">
+              This field is required
+            </p>
           </div>
-          <div class="last-name-container input-container">
-            <label for="lastName">Last Name *</label> 
-            <input type="text" name="lastName" id="lastName"  required >
-             <p class="hidden" id="lastName-Error">This field is required</p>
+          <div class="input-container">
+            <label for="lname">
+              Last Name
+            </label>
+            <input type="text" name="lname" id="lname" required>
+            <p class="hidden error">
+              This field is required
+            </p>
+          </div>
+        </div>
+        <div class="input-container">
+          <label for="email">Email Address</label>
+          <input type="email" name="email" id="email">
+          <p class="hidden error">
+              Please enter a valid email address
+            </p>
+        </div>
+        
+          <fieldset>
+            <legend>Query Type</legend>
+            <label for="general">
+              <input type="radio" name="query" id="general" value="general inquiry">
+              General Inquiry
+             
+            </label>
+
+            <label for="support">
+              
+              <input type="radio" name="query" id="support" value="support request">
+              Support Request
+            </label>
+            
+          </fieldset>
+          <p class="hidden error">
+              Please select a query type
+            </p>
+          <div class="input-container">
+            <label for="message">Message</label>
+            <textarea name="message" id="message" rows="5" required>
+
+            </textarea>
+            <p class="hidden error">
+              This field is required
+            </p>
           </div>
 
-            </fieldset>
-            <fieldset class="email">
-            <div class="email-container input-container">
-              <label for="email">Email Address *</label>
-              <input type="email" name="email" id="email" required >
-               <p class="hidden" id="email-Error">This field is required</p>
-            </div>
-            </fieldset>
-              <fieldset class="input-container query-container">
-                <legend>Inquiry Type *</legend>
-            <div class="query">
-              <label for="query" class="general-Inquiry">
-                <input type="radio" name="Inquiry-type" id="general-Inquiry" required  value="General Inquiry">
-                General Inquiry</label>
-            </div>
-              <div class="support">
-                <label for="support">
-                  <input type="radio" name="query-type" id="support" required  value="Support Request">
-              
-                  Support Request</label>
-                   
-              </div>
-              
-              </fieldset>
-              <p class="hidden " id="query-error">Please select a query type</p>
-             <fieldset class="message">
-              <div class="message">
-                <label for="message">Message * </label>
-                <textarea name="message" id="message" maxlength="300" required ></textarea>
-                 <p class="hidden" id="message-Error">This field is required</p>
-              </div>
-              
-              <div class="consent">
-                <input type="checkbox" name="consent" id="consent" required >
-                <label for="consent">I consent to being contacted by the team *</label>
-                 <p class="hidden" id="consent-Error">To submit this form, please consent to being contacted</p>
-              </div>
-              </fieldset>
-              <button type="submit">Submit</button>
-              
-      </form>
+          <div class="input-container">
+             <label for="consent"> <input type="checkbox" name="consent" id="consent"> I consent to being contacted by the team </label>
+            <p class="hidden error">
+              To submit this form, please consent to being contacted
+            </p>
+          </div>
 
+          <button type="submit">Submit</button>
+        </form>
+
+
+  </main>
 
 
 

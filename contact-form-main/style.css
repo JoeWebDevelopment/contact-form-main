@@ -49,147 +49,104 @@ fieldset {
 }
 
 
-/* base styles */
 body{
-    display: grid;
-    height: 100%;
-    width: 100%;
-    place-items: center;
     background-color: var(--clr-green-light);
+    display: grid;
+    place-content: center;
+    align-content: center;
+    min-height: 100vh;
     font-family: var(--ff-main);
 }
 
-
-
-form{
-
-    background-color: white;
+main{
+    background-color: var(--clr-white);
+    border-radius: 8px;
+    padding: var(--gap-500);
     display: flex;
     flex-direction: column;
-    max-width: 795px;
-    padding: var(--gap-500);
-    align-items: flex-start;
-    border-radius: 8px;
-
+    gap: var(--gap-400);
 }
 
-
 .input-container{
+
     display: flex;
     flex-direction: column;
     gap: var(--gap-100);
 }
 
-input{
-    font-size: 1.125rem;
-    border-radius: 8px;
-    border: 1px solid var(--clr-light-grey);
-    font-weight: 400;
-    line-height: 150%;
-
-}
-
-.names-container{
+.name-group{
     display: flex;
     flex-direction: row;
-    gap: var(--gap-200);
+    gap: var(--gap-150);
 }
 
-.input-container label, .input-container legend, label{
-    font-size: 1rem;
+label{
     color: var(--clr-grey);
     font-weight: 400;
     line-height: 150%;
-    border: none;
+    font-size: 1rem;
 }
 
-fieldset{
-
-    border: none;
+input[type="text"], input[type="email"]{
+    padding: var(--gap-150) var(--gap-300);
+    border: 1px solid var(--clr-light-grey);
+    border-radius: 8px;
+    font-size: 1.125rem;
 }
 
-.email-container{
+form{
     display: flex;
     flex-direction: column;
-    align-self: stretch;
-    gap: var(--gap-100);
-
+    gap: var(--gap-200);
 }
-
-.email-container input{
-    width: 100%;
-    align-self: stretch;
-}
-.email{
-    align-self: stretch;
-}
-
-.query, .support{
+label[for="support"],label[for="general"]{
     border: 1px solid var(--clr-light-grey);
-    padding: 4px;
-    display: flex;
-    flex: 1 0 0;
-    align-items: center;
+    padding: var(--gap-150) var(--gap-300);
+    align-self: stretch;
+    width: 100%;
     border-radius: 8px;
-    gap: var(--gap-300);
 }
-
-.query-container{
+legend{
+    margin-bottom: var(--gap-200);
+}
+fieldset{
     display: flex;
     flex-direction: row;
-    gap: var(--gap-200);
-    align-self: stretch;
-}
-
-.message{
-    display: flex;
-    flex-direction: column;
-    align-self: stretch;
+    justify-content: flex-start;
     gap: var(--gap-150);
-
 }
 
 textarea{
-    font-size: 1.25rem;
-    padding: var(--gap-150) var(--gap-300);
+    resize: none;
     border-radius: 8px;
     border: 1px solid var(--clr-light-grey);
-    resize: none;
 }
 
 button{
-    align-self: stretch;
-    padding: var(--gap-200) var(--gap-500);
     background-color: var(--clr-green);
+    color: white;
+    padding: var(--gap-200) var(--gap-500);
     border: none;
     border-radius: 8px;
-    font-size: .8rem;
-    color: white;
+    font-size: 1.125rem;
     font-weight: 700;
     line-height: 150%;
-    font-family: var(--ff-main);
-
 }
 
 
 
-/* States */
-
-.query:has(input:checked),
-.support:has(input:checked) {
-  background-color: var(--clr-green-light);
-  border-color: var(--clr-green);
+button:hover{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0.50) 100%), var(--color-green-600, #0C7D69);
 }
 
 p{
-    color: var(--clr-error);
-    font-size: .85rem;
+    color: var(--clr-error)
 }
 
 .hidden{
     display: none;
 }
 
-.input-error{
-    border: 1px solid var(--clr-error);
+.error {
+    border-color: var(--clr-error)
 }
