@@ -11,7 +11,7 @@
     --clr-error: #D73C3C;
 
     /* Typogr aphy */
-    --ff-main: "Karla", sans-serif;
+    --ff-main: 'Karla', sans-serif;
 
 
     /* spacing */
@@ -52,8 +52,7 @@ fieldset {
 body{
     background-color: var(--clr-green-light);
     display: grid;
-    place-content: center;
-    align-content: center;
+    place-items: center;
     min-height: 100vh;
     font-family: var(--ff-main);
 }
@@ -65,6 +64,13 @@ main{
     display: flex;
     flex-direction: column;
     gap: var(--gap-400);
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    align-self: flex-start;
 }
 
 .input-container{
@@ -98,6 +104,7 @@ form{
     display: flex;
     flex-direction: column;
     gap: var(--gap-200);
+    z-index: 1;
 }
 label[for="support"],label[for="general"]{
     border: 1px solid var(--clr-light-grey);
@@ -116,10 +123,24 @@ fieldset{
     gap: var(--gap-150);
 }
 
+input[type="text"],
+input[type="email"],
+textarea,
+button {
+  width: 100%;
+}
+
 textarea{
     resize: none;
     border-radius: 8px;
     border: 1px solid var(--clr-light-grey);
+    padding: var(--gap-150) var(--gap-300);
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 150%;
+    height: 110px;
+    font-family: var(--ff-main);
+    max-width: 605px;
 }
 
 button{
@@ -131,12 +152,14 @@ button{
     font-size: 1.125rem;
     font-weight: 700;
     line-height: 150%;
+   
 }
 
 
 
 button:hover{
     background: linear-gradient(0deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0.50) 100%), var(--color-green-600, #0C7D69);
+    cursor: pointer; 
 }
 
 p{
@@ -147,6 +170,58 @@ p{
     display: none;
 }
 
-.error {
-    border-color: var(--clr-error)
+input[type="text"].error, input[type="email"].error, textarea.error{
+    border: 1px solid var(--clr-error)
+}
+
+label:hover{
+    cursor: pointer;
+}
+
+label:has(input[type="radio"]:checked) {
+  background-color: var(--clr-green-light);
+  border-color: var(--clr-green);
+}
+
+fieldset label.error {
+  border-color: var(--clr-error);
+}
+
+#success-message{
+    background: var(--clr-grey);
+    border-radius: 12px;
+    padding: var(--gap-300);
+    position: absolute;
+    z-index: 99;
+    top: -14%;
+    
+}
+
+#success-message p{
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--gap-150);
+}
+
+#success-message p:last-of-type{
+    color: white;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* media queries */
+/* tablet */
+
+@media (max-width:720px){
+    .name-group, .query-group{
+        flex-direction: column;
+    }
+    #success-message{
+        top: 0%;
+    }
+
 }
